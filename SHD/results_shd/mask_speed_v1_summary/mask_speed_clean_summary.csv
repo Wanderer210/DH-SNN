@@ -1,0 +1,3 @@
+mode,seed,clean_acc,clean_loss,mask_type,mask_source,mask_md5,W_fast_norm_mean,fast_current_ratio_mean,branch_imbalance_ratio_mean,branch_cv_mean
+fastslow_random_mask,0,0.875000,0.495282,random,checkpoint_buffer,903a48de1e240e727263575f3720354e,0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00
+fastslow_block_mask,0,0.820230,0.831071,block,checkpoint_buffer,eac657778a29eae441361302b8045722,0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00

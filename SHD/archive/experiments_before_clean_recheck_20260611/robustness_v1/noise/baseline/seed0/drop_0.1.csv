@@ -1,0 +1,2 @@
+noise_type,noise_level,test_acc,clean_acc,acc_drop
+drop,0.1,0.798,0.844,0.04599999999999993

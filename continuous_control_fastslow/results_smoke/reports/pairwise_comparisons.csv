@@ -1,0 +1,6 @@
+comparison,clean_action_mse_delta,clean_return_delta,robust_return_delta_mean
+snn_fastslow_random_mask vs snn_slow_only,-1.9776169210600388e-05,11.301112421662765,-1.7581324415193649
+gamma_zero_control vs snn_slow_only,0.0,0.0,0.0
+eta_zero_control vs snn_slow_only,0.0,0.0,0.0
+mlp_student vs snn_slow_only,-0.0021267835982144,0.7485833385135265,-7.966824728837764
+mlp_student vs snn_fastslow_random_mask,-0.0021070074290037996,-10.552529083149238,-6.208692287318399

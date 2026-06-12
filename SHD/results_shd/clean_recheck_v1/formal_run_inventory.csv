@@ -1,0 +1,7 @@
+mode,seed,save_dir,has_log_csv,has_config_json,has_best_checkpoint,best_checkpoint_path,has_last_checkpoint,last_checkpoint_path,has_mask_info,has_fast_diag,has_checkpoint_info,logged_best_acc,logged_best_epoch,logged_final_acc,config_seed,config_mask_type,config_use_fast_weights,config_gamma_fw,config_eta_fw,config_device,config_eval_subset,notes
+baseline_slow_only,0,results_shd/formal_gpu_v1/baseline_slow_only/seed0,True,True,False,,False,,True,False,False,0.8660,19,0.8260,0,random,0,0.1,0.001,cuda,500,NO_CHECKPOINT_FOUND
+eta_zero_control,0,results_shd/formal_gpu_v1/eta_zero_control/seed0,True,True,False,,False,,True,True,False,0.8660,19,0.8260,0,random,1,0.1,0.0,cuda,500,NO_CHECKPOINT_FOUND
+fastslow_block_mask,0,results_shd/formal_gpu_v1/fastslow_block_mask/seed0,True,True,False,,False,,True,True,False,0.8620,19,0.8560,0,block,1,0.1,0.001,cuda,500,NO_CHECKPOINT_FOUND
+fastslow_default,0,results_shd/formal_gpu_v1/fastslow_default/seed0,True,True,False,,False,,True,True,False,0.8920,19,0.8460,0,random,1,0.1,0.001,cuda,500,NO_CHECKPOINT_FOUND
+fastslow_random_mask,0,results_shd/formal_gpu_v1/fastslow_random_mask/seed0,True,True,False,,False,,True,True,False,0.8920,19,0.8460,0,random,1,0.1,0.001,cuda,500,NO_CHECKPOINT_FOUND
+gamma_zero_control,0,results_shd/formal_gpu_v1/gamma_zero_control/seed0,True,True,False,,False,,True,True,False,0.8660,19,0.8260,0,random,1,0.0,0.001,cuda,500,NO_CHECKPOINT_FOUND

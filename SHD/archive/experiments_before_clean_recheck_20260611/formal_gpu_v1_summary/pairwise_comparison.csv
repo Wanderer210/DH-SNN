@@ -1,0 +1,5 @@
+comparison,mean_delta_best_test_acc,std_delta_best_test_acc,per_seed_delta,interpretation
+fastslow vs baseline,0.026000000000000023,0.0,['0.0260'],fastslow > baseline
+gamma=0 vs baseline,0.0,0.0,['0.0000'],no significant difference
+eta=0 vs baseline,0.0,0.0,['0.0000'],no significant difference
+block vs random mask,-0.030000000000000027,0.0,['-0.0300'],fastslow < baseline

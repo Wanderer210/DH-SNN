@@ -1,0 +1,11 @@
+{
+  "best_test_acc": 0.8202296819787986,
+  "best_epoch": 18,
+  "final_test_acc": 0.801678445229682,
+  "mask_md5": "eac657778a29eae441361302b8045722",
+  "mask_shape": [
+    256,
+    700
+  ],
+  "mask_sum": 44800.0
+}

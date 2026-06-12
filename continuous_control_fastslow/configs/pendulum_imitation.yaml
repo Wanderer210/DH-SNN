@@ -1,0 +1,22 @@
+epochs: 100
+batch_size: 256
+lr: 0.001
+weight_decay: 0.00001
+grad_clip: 1.0
+modes:
+  - mlp_student
+  - snn_slow_only
+  - snn_fastslow_random_mask
+  - gamma_zero_control
+  - eta_zero_control
+snn:
+  input_dim: 64
+  hidden_dim: 64
+  branch: 4
+  sim_steps: 20
+  gamma_fw: 0.1
+  eta_fw: 0.001
+  lambda_fw: 0.95
+  rho_pre: 0.9
+  rho_post: 0.9
+  fast_clip: 1.0

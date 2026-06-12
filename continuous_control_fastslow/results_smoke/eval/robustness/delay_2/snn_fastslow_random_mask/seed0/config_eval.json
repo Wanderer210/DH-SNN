@@ -1,0 +1,8 @@
+{
+  "condition": "delay",
+  "dynamics_shift_implemented": false,
+  "expert_source": "sb3_ppo",
+  "mode": "snn_fastslow_random_mask",
+  "seed": 0,
+  "value": 2
+}

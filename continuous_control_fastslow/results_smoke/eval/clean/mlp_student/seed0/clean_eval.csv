@@ -1,0 +1,2 @@
+mode,seed,action_mse,action_mae,action_corr,action_sign_acc,action_saturation_rate,mask_source,return_mean,return_std,episode_length_mean,action_mean,action_std,action_smoothness,failure_rate
+mlp_student,0,0.002239534631371498,0.038373518735170364,0.9841618474720812,0.996,0.0,not_applicable,-1254.0013357481687,241.5224518493577,200.0,-0.007479479370464101,0.13635050091484008,0.01697683070397856,0.2

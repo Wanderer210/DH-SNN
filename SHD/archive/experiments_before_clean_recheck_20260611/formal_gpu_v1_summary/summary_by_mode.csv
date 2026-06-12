@@ -1,0 +1,7 @@
+mode,n_seeds,n_success,mean_best_test_acc,std_best_test_acc,mean_final_test_acc,std_final_test_acc,mean_fast_current_ratio,std_fast_current_ratio,mean_branch_imbalance_ratio,std_branch_imbalance_ratio,mean_branch_cv,std_branch_cv,mean_max_gpu_allocated_mb
+baseline_slow_only,1,1,0.866,0.0,0.826,0.0,0.0,0.0,0.0,0.0,0.0,0.0,222.2
+eta_zero_control,1,1,0.866,0.0,0.826,0.0,0.0,0.0,0.0,0.0,0.0,0.0,312.7
+fastslow_block_mask,1,1,0.862,0.0,0.856,0.0,0.0051658719913524115,0.0,380.61092349999996,0.0,1.051808945,0.0,312.7
+fastslow_default,1,1,0.892,0.0,0.846,0.0,0.004756229608331801,0.0,3.77073625,0.0,0.2036893815,0.0,312.7
+fastslow_random_mask,1,1,0.892,0.0,0.846,0.0,0.004756229608331801,0.0,3.77073625,0.0,0.2036893815,0.0,312.7
+gamma_zero_control,1,1,0.866,0.0,0.826,0.0,0.0045943186522835995,0.0,0.0,0.0,0.0,0.0,312.7

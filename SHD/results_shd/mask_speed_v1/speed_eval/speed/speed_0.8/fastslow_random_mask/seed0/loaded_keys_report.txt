@@ -1,0 +1,5 @@
+Checkpoint: results_shd/mask_speed_v1/train/fastslow_random_mask/seed0/model_best.pth
+Mask in checkpoint: True
+Mask source: checkpoint_buffer
+Missing keys: []
+Unexpected keys: []

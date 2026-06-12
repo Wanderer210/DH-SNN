@@ -1,0 +1,7 @@
+{
+  "mean_return": -1204.9137066938001,
+  "path": "/home/zy/zhaoyue/DH-SNN-main/continuous_control_fastslow/results_smoke/expert/ppo_pendulum_seed0.zip",
+  "seed": 0,
+  "source": "sb3_ppo",
+  "timesteps": 5000
+}

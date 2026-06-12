@@ -1,0 +1,8 @@
+{
+  "condition": "dynamics_torque",
+  "dynamics_shift_implemented": true,
+  "expert_source": "sb3_ppo",
+  "mode": "snn_fastslow_random_mask",
+  "seed": 0,
+  "value": 0.8
+}

@@ -1,0 +1,8 @@
+{
+  "condition": "noise",
+  "dynamics_shift_implemented": false,
+  "expert_source": "sb3_ppo",
+  "mode": "mlp_student",
+  "seed": 0,
+  "value": 0.05
+}

@@ -1,0 +1,2 @@
+condition,value,mode,seed,return_mean,return_std,episode_length_mean,action_mean,action_std,action_smoothness,failure_rate,action_mse,W_fast_norm_mean,fast_current_ratio_mean,branch_imbalance_ratio_mean,branch_cv_mean
+dynamics_gravity,1.2,gamma_zero_control,0,-1149.509305603458,313.2369326152773,200.0,-0.002374591639672868,0.21765514551093773,0.027474717049854786,0.2,0.00508212810382247,30.3354816730042,14.63272162467362,1.0687061377584934,0.02945771244056523

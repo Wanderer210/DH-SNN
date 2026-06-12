@@ -1,0 +1,2 @@
+condition,value,mode,seed,return_mean,return_std,episode_length_mean,action_mean,action_std,action_smoothness,failure_rate,action_mse
+noise,0.05,mlp_student,0,-1254.5205115916267,241.74802701815412,200.0,-0.007878508139343465,0.1358149189310852,0.017927215358794636,0.2,0.010189980268478394

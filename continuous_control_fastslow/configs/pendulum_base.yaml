@@ -1,0 +1,7 @@
+env_id: Pendulum-v1
+seed: 0
+device: cuda
+action_limit: 2.0
+max_episode_steps: 200
+observation_dim: 3
+action_dim: 1

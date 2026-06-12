@@ -1,0 +1,2 @@
+noise_type,noise_level,test_acc,clean_acc,acc_drop
+jitter,2,0.822,0.838,0.016000000000000014

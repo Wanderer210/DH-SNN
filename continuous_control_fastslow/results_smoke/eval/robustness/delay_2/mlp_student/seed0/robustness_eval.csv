@@ -1,0 +1,2 @@
+condition,value,mode,seed,return_mean,return_std,episode_length_mean,action_mean,action_std,action_smoothness,failure_rate,action_mse
+delay,2,mlp_student,0,-1270.7446776354477,243.98971189728718,200.0,-0.010400546738004779,0.1316975612838101,0.016501547983992636,0.2,0.01209088321775198

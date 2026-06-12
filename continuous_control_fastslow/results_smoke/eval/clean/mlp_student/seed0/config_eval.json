@@ -1,0 +1,6 @@
+{
+  "checkpoint": "/home/zy/zhaoyue/DH-SNN-main/continuous_control_fastslow/results_smoke/students/mlp_student/seed0/model_best.pth",
+  "mask_source": "not_applicable",
+  "mode": "mlp_student",
+  "seed": 0
+}

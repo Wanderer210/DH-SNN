@@ -1,0 +1,2 @@
+condition,value,mode,seed,return_mean,return_std,episode_length_mean,action_mean,action_std,action_smoothness,failure_rate,action_mse
+dynamics_torque,0.8,mlp_student,0,-1254.0013357481687,241.5224518493577,200.0,-0.007479479370464101,0.13635050091484008,0.01697683070397856,0.2,0.010054453276097775

@@ -1,0 +1,70 @@
+gradient type:  MG
+Device: cuda:0
+Seed: 1
+Fast weights      : ENABLED
+  gamma_fw        : 0.1
+  eta_fw          : 0.001
+  lambda_fw       : 0.95
+  rho_pre         : 0.9
+  rho_post        : 0.9
+  fast_clip       : 1.0
+  fast_update     : ENABLED
+Branch            : 2
+Noise rate        : 0.01
+Time steps        : 100
+Remain time       : 5
+Coding time       : 10
+Save dir          : /home/zy/zhaoyue/DH-SNN-main/multitimescale_xor/results_fastslow_extended/exp1_baseline/fastslow/seed1
+Epochs            : 50
+Learning rate     : 0.01
+------------------------------------------------------------
+Epoch   0 | Loss: 37.3466 | Acc: 0.506 | LR: 0.01000 | FastW: ON
+Epoch   1 | Loss: 36.2103 | Acc: 0.543 | LR: 0.01000 | FastW: ON
+Epoch   2 | Loss: 31.2192 | Acc: 0.726 | LR: 0.01000 | FastW: ON
+Epoch   3 | Loss: 24.8878 | Acc: 0.867 | LR: 0.01000 | FastW: ON
+Epoch   4 | Loss: 22.9179 | Acc: 0.894 | LR: 0.01000 | FastW: ON
+Epoch   5 | Loss: 22.2669 | Acc: 0.905 | LR: 0.01000 | FastW: ON
+Epoch   6 | Loss: 21.7657 | Acc: 0.913 | LR: 0.01000 | FastW: ON
+Epoch   7 | Loss: 21.4723 | Acc: 0.918 | LR: 0.01000 | FastW: ON
+Epoch   8 | Loss: 21.2846 | Acc: 0.921 | LR: 0.01000 | FastW: ON
+Epoch   9 | Loss: 21.1513 | Acc: 0.923 | LR: 0.01000 | FastW: ON
+Epoch  10 | Loss: 21.0695 | Acc: 0.924 | LR: 0.01000 | FastW: ON
+Epoch  11 | Loss: 20.9671 | Acc: 0.926 | LR: 0.01000 | FastW: ON
+Epoch  12 | Loss: 20.8558 | Acc: 0.928 | LR: 0.01000 | FastW: ON
+Epoch  13 | Loss: 20.7657 | Acc: 0.929 | LR: 0.01000 | FastW: ON
+Epoch  14 | Loss: 20.6589 | Acc: 0.931 | LR: 0.01000 | FastW: ON
+Epoch  15 | Loss: 20.6107 | Acc: 0.932 | LR: 0.01000 | FastW: ON
+Epoch  16 | Loss: 20.5450 | Acc: 0.933 | LR: 0.01000 | FastW: ON
+Epoch  17 | Loss: 20.4836 | Acc: 0.934 | LR: 0.01000 | FastW: ON
+Epoch  18 | Loss: 20.3793 | Acc: 0.936 | LR: 0.01000 | FastW: ON
+Epoch  19 | Loss: 20.4814 | Acc: 0.934 | LR: 0.01000 | FastW: ON
+Epoch  20 | Loss: 20.5021 | Acc: 0.934 | LR: 0.01000 | FastW: ON
+Epoch  21 | Loss: 20.4963 | Acc: 0.934 | LR: 0.01000 | FastW: ON
+Epoch  22 | Loss: 20.3375 | Acc: 0.937 | LR: 0.01000 | FastW: ON
+Epoch  23 | Loss: 20.3930 | Acc: 0.936 | LR: 0.01000 | FastW: ON
+Epoch  24 | Loss: 20.4249 | Acc: 0.935 | LR: 0.01000 | FastW: ON
+Epoch  25 | Loss: 20.3976 | Acc: 0.936 | LR: 0.01000 | FastW: ON
+Epoch  26 | Loss: 20.2961 | Acc: 0.938 | LR: 0.01000 | FastW: ON
+Epoch  27 | Loss: 20.1917 | Acc: 0.940 | LR: 0.01000 | FastW: ON
+Epoch  28 | Loss: 20.0621 | Acc: 0.942 | LR: 0.01000 | FastW: ON
+Epoch  29 | Loss: 20.0864 | Acc: 0.941 | LR: 0.01000 | FastW: ON
+Epoch  30 | Loss: 20.1045 | Acc: 0.941 | LR: 0.01000 | FastW: ON
+Epoch  31 | Loss: 19.9723 | Acc: 0.944 | LR: 0.01000 | FastW: ON
+Epoch  32 | Loss: 20.0382 | Acc: 0.942 | LR: 0.01000 | FastW: ON
+Epoch  33 | Loss: 20.0035 | Acc: 0.943 | LR: 0.01000 | FastW: ON
+Epoch  34 | Loss: 19.8092 | Acc: 0.946 | LR: 0.01000 | FastW: ON
+Epoch  35 | Loss: 19.8490 | Acc: 0.946 | LR: 0.01000 | FastW: ON
+Epoch  36 | Loss: 19.8094 | Acc: 0.946 | LR: 0.01000 | FastW: ON
+Epoch  37 | Loss: 19.9830 | Acc: 0.943 | LR: 0.01000 | FastW: ON
+Epoch  38 | Loss: 19.9908 | Acc: 0.943 | LR: 0.01000 | FastW: ON
+Epoch  39 | Loss: 19.9134 | Acc: 0.944 | LR: 0.01000 | FastW: ON
+Epoch  40 | Loss: 19.7724 | Acc: 0.947 | LR: 0.01000 | FastW: ON
+Epoch  41 | Loss: 19.8260 | Acc: 0.946 | LR: 0.01000 | FastW: ON
+Epoch  42 | Loss: 19.8882 | Acc: 0.945 | LR: 0.01000 | FastW: ON
+Epoch  43 | Loss: 19.8854 | Acc: 0.945 | LR: 0.01000 | FastW: ON
+Epoch  44 | Loss: 19.7673 | Acc: 0.947 | LR: 0.01000 | FastW: ON
+Epoch  45 | Loss: 19.7218 | Acc: 0.948 | LR: 0.01000 | FastW: ON
+Epoch  46 | Loss: 19.6687 | Acc: 0.949 | LR: 0.01000 | FastW: ON
+Epoch  47 | Loss: 19.7850 | Acc: 0.947 | LR: 0.01000 | FastW: ON
+Epoch  48 | Loss: 19.7703 | Acc: 0.947 | LR: 0.01000 | FastW: ON
+Epoch  49 | Loss: 19.9360 | Acc: 0.944 | LR: 0.00100 | FastW: ON

@@ -1,0 +1,2 @@
+condition,value,mode,seed,return_mean,return_std,episode_length_mean,action_mean,action_std,action_smoothness,failure_rate,action_mse,W_fast_norm_mean,fast_current_ratio_mean,branch_imbalance_ratio_mean,branch_cv_mean
+noise,0.05,snn_fastslow_random_mask,0,-1244.781205938461,274.03012093717194,200.0,-0.20434368127188646,0.11604571156348184,0.017787507354707723,0.2,0.02214629575610161,44.62080553818559,21.949024468201284,1.0696585520029072,0.03022205997236306

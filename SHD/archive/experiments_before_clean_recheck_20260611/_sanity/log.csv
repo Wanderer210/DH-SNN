@@ -1,0 +1,1 @@
+epoch,train_loss,train_acc,test_acc,lr,best_test_acc,use_fast_weights,gamma_fw,eta_fw,lambda_fw,disable_fast_update

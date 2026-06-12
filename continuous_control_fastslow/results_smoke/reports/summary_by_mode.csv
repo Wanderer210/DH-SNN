@@ -1,0 +1,6 @@
+epoch,train_mse,val_mse,best_val_mse,action_mae,action_corr,lr,mode,source_file
+3.0,0.0036097118863835,0.0032967433799058,0.0032967433799058,0.047115009278059,0.9786287055382804,0.001,eta_zero_control,/home/zy/zhaoyue/DH-SNN-main/continuous_control_fastslow/results_smoke/students/eta_zero_control/seed0/log.csv
+3.0,0.0036097118863835,0.0032967433799058,0.0032967433799058,0.047115009278059,0.9786287055382804,0.001,gamma_zero_control,/home/zy/zhaoyue/DH-SNN-main/continuous_control_fastslow/results_smoke/students/gamma_zero_control/seed0/log.csv
+3.0,0.0043328540486982,0.0035050776787102,0.0035050776787102,0.0470576360821723,0.9768320852344672,0.001,mlp_student,/home/zy/zhaoyue/DH-SNN-main/continuous_control_fastslow/results_smoke/students/mlp_student/seed0/log.csv
+3.0,0.0035624718439066,0.0032710710074752,0.0032710710074752,0.0463790707290172,0.9790265348674988,0.001,snn_fastslow_random_mask,/home/zy/zhaoyue/DH-SNN-main/continuous_control_fastslow/results_smoke/students/snn_fastslow_random_mask/seed0/log.csv
+3.0,0.0036097118863835,0.0032967433799058,0.0032967433799058,0.047115009278059,0.9786287055382804,0.001,snn_slow_only,/home/zy/zhaoyue/DH-SNN-main/continuous_control_fastslow/results_smoke/students/snn_slow_only/seed0/log.csv

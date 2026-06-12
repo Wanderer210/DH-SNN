@@ -1,0 +1,27 @@
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+*.tmp
+*.bak
+*.log
+*.out
+.DS_Store
+
+# Large data
+../data/SHD/
+data/SHD/
+*.h5
+*.npy
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Large experiment outputs
+results_shd/**/fast_diag*.csv
+results_shd/**/robustness_per_sample.csv
+results_shd/**/clean_per_sample.csv
+

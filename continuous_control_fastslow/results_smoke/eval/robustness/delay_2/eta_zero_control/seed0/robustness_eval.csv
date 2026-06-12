@@ -1,0 +1,2 @@
+condition,value,mode,seed,return_mean,return_std,episode_length_mean,action_mean,action_std,action_smoothness,failure_rate,action_mse,W_fast_norm_mean,fast_current_ratio_mean,branch_imbalance_ratio_mean,branch_cv_mean
+delay,2,eta_zero_control,0,-1246.7004248918886,239.03462403715213,200.0,0.02629007617436583,0.149396818420102,0.018451959159618347,0.2,0.006474816706031561,0.0,0.0,0.0,0.0

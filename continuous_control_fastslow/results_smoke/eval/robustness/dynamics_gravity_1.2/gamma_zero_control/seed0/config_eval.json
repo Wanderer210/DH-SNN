@@ -1,0 +1,8 @@
+{
+  "condition": "dynamics_gravity",
+  "dynamics_shift_implemented": true,
+  "expert_source": "sb3_ppo",
+  "mode": "gamma_zero_control",
+  "seed": 0,
+  "value": 1.2
+}

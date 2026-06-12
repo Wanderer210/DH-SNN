@@ -1,0 +1,7 @@
+mode,seed,status,best_test_acc,best_epoch,final_test_acc,final_train_acc,final_loss,n_epochs,mean_W_fast_norm,max_W_fast_norm,mean_fast_current_ratio,mean_spike_rate,max_clip_saturation,mean_branch_imbalance_ratio,max_branch_imbalance_ratio,mean_branch_cv,max_branch_cv,max_gpu_allocated_mb,max_gpu_reserved_mb,device,torch_version,cuda_version,error_message
+baseline_slow_only,0,success,0.866,8,0.826,0.9633,0.1116,20,,,,,,,,,,222.2,318.8,cuda,2.4.0+cu121,12.1,
+eta_zero_control,0,success,0.866,8,0.826,0.9633,0.1116,20,0.0,0.0,0.0,0.012611607000000002,0.0,0.0,0.0,0.0,0.0,312.7,411.0,cuda,2.4.0+cu121,12.1,
+fastslow_block_mask,0,success,0.862,24,0.856,0.9769,0.0704,20,0.7914883344645001,2.994486,0.0051658719913524115,0.01529017892,0.0,380.61092349999996,517687.7,1.051808945,1.975101,312.7,411.0,cuda,2.4.0+cu121,12.1,
+fastslow_default,0,success,0.892,36,0.846,0.966,0.1036,20,0.6747072048135001,2.675054,0.004756229608331801,0.01230468775,0.0,3.77073625,79.57209,0.2036893815,1.891172,312.7,411.0,cuda,2.4.0+cu121,12.1,
+fastslow_random_mask,0,success,0.892,36,0.846,0.966,0.1036,20,0.6747072048135001,2.675054,0.004756229608331801,0.01230468775,0.0,3.77073625,79.57209,0.2036893815,1.891172,312.7,411.0,cuda,2.4.0+cu121,12.1,
+gamma_zero_control,0,success,0.866,8,0.826,0.9633,0.1116,20,0.6729889819195001,2.709747,0.0045943186522835995,0.012611607000000002,0.0,0.0,0.0,0.0,0.0,312.7,411.0,cuda,2.4.0+cu121,12.1,

@@ -1,0 +1,74 @@
+{
+  "mask_type": "block",
+  "input_size": 700,
+  "branch": 4,
+  "output_dim": 64,
+  "branch_0_n_connections": 175,
+  "branch_0_channels": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      170,
+      171,
+      172,
+      173,
+      174
+    ]
+  ],
+  "branch_1_n_connections": 175,
+  "branch_1_channels": [
+    [
+      175,
+      176,
+      177,
+      178,
+      179
+    ],
+    [
+      345,
+      346,
+      347,
+      348,
+      349
+    ]
+  ],
+  "branch_2_n_connections": 175,
+  "branch_2_channels": [
+    [
+      350,
+      351,
+      352,
+      353,
+      354
+    ],
+    [
+      520,
+      521,
+      522,
+      523,
+      524
+    ]
+  ],
+  "branch_3_n_connections": 175,
+  "branch_3_channels": [
+    [
+      525,
+      526,
+      527,
+      528,
+      529
+    ],
+    [
+      695,
+      696,
+      697,
+      698,
+      699
+    ]
+  ]
+}

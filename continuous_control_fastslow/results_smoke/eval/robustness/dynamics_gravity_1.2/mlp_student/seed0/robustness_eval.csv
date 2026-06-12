@@ -1,0 +1,2 @@
+condition,value,mode,seed,return_mean,return_std,episode_length_mean,action_mean,action_std,action_smoothness,failure_rate,action_mse
+dynamics_gravity,1.2,mlp_student,0,-1159.7774510916659,325.24047554947094,200.0,0.01771948378928937,0.19239632887888922,0.024266973613344844,0.2,0.00989558082073927

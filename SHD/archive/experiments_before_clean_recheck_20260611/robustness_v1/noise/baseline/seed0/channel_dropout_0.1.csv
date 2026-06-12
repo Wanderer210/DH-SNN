@@ -1,0 +1,2 @@
+noise_type,noise_level,test_acc,clean_acc,acc_drop
+channel_dropout,0.1,0.786,0.844,0.05799999999999994
